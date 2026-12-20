@@ -111,8 +111,6 @@ main() {
   printf '%s
 ' "1) Symfony server logs"
   printf '%s
-' "2) Docker logs"
-  printf '%s
 ' "3) Inspection run log"
   printf '%s
 ' "4) Inspection summary txt"
@@ -144,10 +142,7 @@ main() {
       require_command symfony || { ui_pause_any; exit 0; }
       exec symfony server:log
       ;;
-    2)
-      require_command docker || { ui_pause_any; exit 0; }
-      exec docker compose logs -f
-      ;;
+
     3)
       show_inspection_file         "inspection run log"         "$INSPECTION_DIR/latest.log"
       ;;

@@ -30,13 +30,6 @@ else
   EXIT_CODE=1
 fi
 
-# Проверка Docker контейнеров
-if docker ps > /dev/null 2>>"$ERR_FILE"; then
-  echo "Docker OK"
-else
-  echo "Docker FAIL"
-  EXIT_CODE=1
-fi
 
 echo "[$timestamp] Health check finished, Exit code: $EXIT_CODE" >> "$LOG_FILE"
 exit $EXIT_CODE

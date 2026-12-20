@@ -13,7 +13,7 @@ print_menu() {
   ui_clear
   ui_banner "Commanding"
   printf '%s\n' ' 1) Route        6) Test          d) Dot'
-  printf '%s\n' ' 2) Server       7) Docker        g) Git'
+  printf '%s\n' ' 2) Server                        g) Git'
   printf '%s\n' ' 3) Fixture      8) Migration     c) Cache'
   printf '%s\n' ' 4) Schema       9) Composer      l) Log'
   printf '%s\n' ' 5) Patch (zip)  i) Inspection'
