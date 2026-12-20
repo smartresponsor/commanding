@@ -79,7 +79,6 @@ ui_banner "Log"
 printf '%s\n' "Logs Menu"
 printf '%s\n' "---------"
 printf '%s\n' "1) Symfony server logs"
-printf '%s\n' "2) Docker logs"
 printf '%s\n' "3) Inspection run log"
 printf '%s\n' "4) Inspection summary txt"
 printf '%s\n' "5) Inspection summary json"
@@ -100,10 +99,7 @@ case "${choice:-}" in
     require_command symfony || { ui_pause_any; exit 0; }
     exec symfony server:log
     ;;
-  2)
-    require_command docker || { ui_pause_any; exit 0; }
-    exec docker compose logs -f
-    ;;
+
   3)
     show_inspection_file \
       "inspection run log" \

@@ -1,7 +1,7 @@
 Commanding manifest
 
 Root contract:
-- Root shell, PowerShell, docker, git, policy, and helper files are the editable producer source.
+- Root shell, PowerShell, git, policy, and helper files are the editable producer source.
 - Embedded dot copies are runtime projections for consumers and are not the primary editing target.
 
 Runtime contract:
@@ -12,7 +12,6 @@ Runtime contract:
 
 Current strengthened source scripts:
 - sh/server.sh
-- sh/docker.sh
 - sh/test.sh
 - sh/schema.sh
 - sh/migration.sh

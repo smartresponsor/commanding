@@ -11,7 +11,7 @@ How to run:
 
 Current script conventions:
 - Bash source scripts live in sh/.
-- PowerShell source scripts live in ps1/ and docker/ps1/.
+- PowerShell source scripts live in ps1/.
 - Runtime logs are written to logs/actions.log and logs/error.log.
 - High-risk actions should ask for explicit confirmation.
 - Script menus should use lib/ui.sh for banner, pause, key input, and runtime helpers.
@@ -22,7 +22,6 @@ Markers:
 
 Strengthened root shell scripts:
 - sh/server.sh
-- sh/docker.sh
 - sh/test.sh
 - sh/schema.sh
 - sh/migration.sh
